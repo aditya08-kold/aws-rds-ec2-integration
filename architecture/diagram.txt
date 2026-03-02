@@ -1,0 +1,13 @@
+             Internet
+                |
+           Public IP
+                |
+             [ EC2 ]
+        (Nginx + PHP App)
+                |
+        Security Group Allow
+            MySQL 3306
+                |
+             [ RDS ]
+        Private MySQL Database
+        No Public Access
